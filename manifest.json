@@ -1,0 +1,19 @@
+{
+  "name": "Naam-Dhara Work Sadhana",
+  "short_name": "Naam-Dhara",
+  "description": "Practice uninterrupted naam-jap while working.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#15110d",
+  "theme_color": "#15110d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
